@@ -2,7 +2,7 @@
 
 **LOIHCal - A in game raid event signup role management addon**
 
-Copyright (C) 2014-2026  ahakola
+Copyright (C) 2014-2027  ahakola
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
