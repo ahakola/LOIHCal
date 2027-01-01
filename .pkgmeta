@@ -3,6 +3,7 @@ package-as: LOIHCal
 license-output: LICENSE.txt
 
 ignore:
+    - LibStub/tests
     - LICENSE.md
+    - NOTICE.md
     - README.md
-    - .travis.yml
